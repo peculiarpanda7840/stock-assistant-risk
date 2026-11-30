@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-11-27T21:58:38Z",
-  "asOf": "2026-11-27",
-  "kind": "daily",
-  "reviewedAt": "2026-11-27T21:57:51.243Z",
+  "publishedAt": "2026-11-30T11:03:53Z",
+  "asOf": "2026-11-30",
+  "kind": "weekly",
+  "reviewedAt": "2026-11-30T11:02:52.831Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -16,7 +16,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "GOOGL",
@@ -29,9 +29,9 @@
       ],
       "cell": "weak/rich",
       "lotTerm": "short",
-      "daysToLongTerm": 86,
+      "daysToLongTerm": 83,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "GEV",
@@ -44,11 +44,11 @@
       ],
       "cell": "strong/attractive",
       "lotTerm": "short",
-      "daysToLongTerm": 246,
+      "daysToLongTerm": 243,
       "flags": [
         "wash-sale"
       ],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "MSFT",
@@ -62,7 +62,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "APLD",
@@ -76,7 +76,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "WULF",
@@ -88,7 +88,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "RIOT",
@@ -100,7 +100,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "IREN",
@@ -114,23 +114,21 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-11-27"
+      "asOf": "2026-11-30"
     },
     {
       "ticker": "AVGO",
-      "action": "Keep",
-      "trimPct": null,
-      "swapTo": null,
+      "action": "Swap",
+      "trimPct": 25,
+      "swapTo": "HPE",
       "triggers": [
         "swap"
       ],
       "cell": "strong/rich",
       "lotTerm": "long",
       "daysToLongTerm": null,
-      "flags": [
-        "below-minimum"
-      ],
-      "asOf": "2026-11-27"
+      "flags": [],
+      "asOf": "2026-11-30"
     }
   ],
   "newTriggers": []
