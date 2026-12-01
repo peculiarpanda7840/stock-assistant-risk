@@ -1,9 +1,9 @@
 {
-  "publishedAt": "2026-11-30T22:27:44Z",
+  "publishedAt": "2026-12-01T21:51:55Z",
   "engine": "3.1.0",
   "tickers": {
     "GEV": {
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "score": 71,
       "ratingRaw": "Buy",
       "rating": "Buy",
@@ -12,9 +12,9 @@
       "pillars": {
         "quality": 73.2,
         "growth": 69.1,
-        "valuation": 72.8,
-        "balance": 72.3,
-        "momentum": 32.6
+        "valuation": 72.9,
+        "balance": 72.9,
+        "momentum": 33.0
       },
       "overlays": [],
       "caps": [],
@@ -24,22 +24,22 @@
         "sector": "XLU"
       },
       "dcf": {
-        "impliedGrowth": 0.0193,
-        "consensusGrowth": 0.2058,
-        "irrMinusR": 0.1085,
-        "r": 0.1124,
+        "impliedGrowth": 0.0258,
+        "consensusGrowth": 0.2063,
+        "irrMinusR": 0.1034,
+        "r": 0.1123,
         "nm": null
       },
       "universePct": {
-        "pct": 96,
+        "pct": 97,
         "n": 533,
         "snapshot": "2026-11-28"
       },
-      "profile": "strong: quality (73), valuation (73), balance (72), growth (69) \u00b7 weak: momentum (33)",
-      "business": 71.0,
-      "entry": 60.8,
-      "businessPct": 96.3,
-      "entryPct": 83.0,
+      "profile": "strong: quality (73), valuation (73), balance (73), growth (69) \u00b7 weak: momentum (33)",
+      "business": 71.1,
+      "entry": 60.9,
+      "businessPct": 96.5,
+      "entryPct": 83.6,
       "cell": "strong/attractive",
       "peakGuard": null,
       "floorPass": true,
@@ -67,7 +67,7 @@
       }
     },
     "GOOGL": {
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "score": 40,
       "ratingRaw": "Sell",
       "rating": "Sell",
@@ -75,10 +75,10 @@
       "coverage": 0.921,
       "pillars": {
         "quality": 35.2,
-        "growth": 30.7,
-        "valuation": 39.4,
+        "growth": 31.2,
+        "valuation": 37.5,
         "balance": 68.3,
-        "momentum": 18.9
+        "momentum": 21.0
       },
       "overlays": [],
       "caps": [],
@@ -91,19 +91,19 @@
         "impliedGrowth": null,
         "consensusGrowth": null,
         "irrMinusR": null,
-        "r": 0.1063,
+        "r": 0.1062,
         "nm": "n/m: FCF \u2212 SBC \u2264 0 (-10662M): no cash flow to discount"
       },
       "universePct": {
-        "pct": 11,
+        "pct": 12,
         "n": 533,
         "snapshot": "2026-11-28"
       },
-      "profile": "strong: balance (68) \u00b7 weak: momentum (19), growth (31), quality (35), valuation (39)",
-      "business": 39.6,
-      "entry": 33.3,
-      "businessPct": 11.2,
-      "entryPct": 8.7,
+      "profile": "strong: balance (68) \u00b7 weak: momentum (21), growth (31), quality (35), valuation (38)",
+      "business": 39.8,
+      "entry": 32.5,
+      "businessPct": 11.9,
+      "entryPct": 8.2,
       "cell": "weak/rich",
       "peakGuard": null,
       "floorPass": false,
@@ -131,22 +131,20 @@
       }
     },
     "VST": {
-      "asOf": "2026-11-30",
-      "score": 53,
+      "asOf": "2026-12-01",
+      "score": 49,
       "ratingRaw": "Hold",
       "rating": "Hold",
       "confidence": "low",
       "coverage": 0.975,
       "pillars": {
         "quality": 61.3,
-        "growth": 41.2,
-        "valuation": 78.0,
+        "growth": 39.7,
+        "valuation": 76.5,
         "balance": 54.8,
-        "momentum": 14.6
+        "momentum": 15.3
       },
-      "overlays": [
-        "insider: +3 points on Business"
-      ],
+      "overlays": [],
       "caps": [],
       "peerSet": "sector energy_infrastructure (18)",
       "benchmarks": {
@@ -154,22 +152,22 @@
         "sector": "XLU"
       },
       "dcf": {
-        "impliedGrowth": 0.1445,
-        "consensusGrowth": 0.1578,
-        "irrMinusR": 0.0051,
-        "r": 0.1039,
+        "impliedGrowth": 0.1485,
+        "consensusGrowth": 0.1581,
+        "irrMinusR": 0.0036,
+        "r": 0.1038,
         "nm": null
       },
       "universePct": {
-        "pct": 55,
+        "pct": 40,
         "n": 533,
         "snapshot": "2026-11-28"
       },
-      "profile": "strong: valuation (78), quality (61) \u00b7 weak: momentum (15)",
-      "business": 53.0,
-      "entry": 59.0,
-      "businessPct": 55.4,
-      "entryPct": 79.1,
+      "profile": "strong: valuation (76), quality (61) \u00b7 weak: momentum (15), growth (40)",
+      "business": 49.2,
+      "entry": 58.1,
+      "businessPct": 40.4,
+      "entryPct": 76.1,
       "cell": "mid/attractive",
       "peakGuard": null,
       "floorPass": true,
@@ -197,7 +195,7 @@
       }
     },
     "AVGO": {
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "score": 57,
       "ratingRaw": "Hold",
       "rating": "Hold",
@@ -206,9 +204,9 @@
       "pillars": {
         "quality": 59.9,
         "growth": 51.2,
-        "valuation": 42.8,
+        "valuation": 36.3,
         "balance": 66.0,
-        "momentum": 20.3
+        "momentum": 21.0
       },
       "overlays": [
         "beneish: confidence \u22121"
@@ -220,10 +218,10 @@
         "sector": "SMH"
       },
       "dcf": {
-        "impliedGrowth": 0.3496,
+        "impliedGrowth": 0.3602,
         "consensusGrowth": 0.4,
-        "irrMinusR": 0.0198,
-        "r": 0.1268,
+        "irrMinusR": 0.0154,
+        "r": 0.1267,
         "nm": null
       },
       "universePct": {
@@ -231,11 +229,11 @@
         "n": 533,
         "snapshot": "2026-11-28"
       },
-      "profile": "strong: balance (66), quality (60) \u00b7 weak: momentum (20)",
+      "profile": "strong: balance (66), quality (60) \u00b7 weak: momentum (21), valuation (36)",
       "business": 56.8,
-      "entry": 36.0,
+      "entry": 31.7,
       "businessPct": 69.1,
-      "entryPct": 11.7,
+      "entryPct": 7.0,
       "cell": "strong/rich",
       "peakGuard": false,
       "floorPass": true,
@@ -263,7 +261,7 @@
       }
     },
     "APLD": {
-      "asOf": "2026-11-30",
+      "asOf": "2026-12-01",
       "score": 52,
       "ratingRaw": "Hold",
       "rating": "Hold",
@@ -271,10 +269,10 @@
       "coverage": 0.643,
       "pillars": {
         "quality": 50.7,
-        "growth": 32.9,
-        "valuation": 65.8,
+        "growth": 33.2,
+        "valuation": 63.6,
         "balance": 77.8,
-        "momentum": 4.6
+        "momentum": 3.6
       },
       "overlays": [
         "insider: +5 points on Business (capped at +5)"
@@ -289,7 +287,7 @@
         "impliedGrowth": null,
         "consensusGrowth": null,
         "irrMinusR": null,
-        "r": 0.1715,
+        "r": 0.1714,
         "nm": "n/m: FCF \u2212 SBC \u2264 0 (-4727M): no cash flow to discount"
       },
       "universePct": {
@@ -297,11 +295,11 @@
         "n": 533,
         "snapshot": "2026-11-28"
       },
-      "profile": "strong: balance (78), valuation (66) \u00b7 weak: momentum (5), growth (33)",
-      "business": 52.2,
-      "entry": 47.4,
-      "businessPct": 53.0,
-      "entryPct": 43.1,
+      "profile": "strong: balance (78), valuation (64) \u00b7 weak: momentum (4), growth (33)",
+      "business": 52.4,
+      "entry": 45.6,
+      "businessPct": 53.4,
+      "entryPct": 38.6,
       "cell": "mid/fair",
       "peakGuard": null,
       "floorPass": true,
@@ -329,18 +327,18 @@
       }
     },
     "MU": {
-      "asOf": "2026-11-30",
-      "score": 70,
+      "asOf": "2026-12-01",
+      "score": 71,
       "ratingRaw": "Buy",
       "rating": "Hold",
       "confidence": "low",
       "coverage": 1.0,
       "pillars": {
         "quality": 81.0,
-        "growth": 57.0,
+        "growth": 57.8,
         "valuation": 98.5,
         "balance": 87.0,
-        "momentum": 37.5
+        "momentum": 40.9
       },
       "overlays": [
         "beneish: confidence \u22121",
@@ -355,10 +353,10 @@
         "sector": "SMH"
       },
       "dcf": {
-        "impliedGrowth": 0.083,
+        "impliedGrowth": 0.0948,
         "consensusGrowth": 0.4,
-        "irrMinusR": 0.2037,
-        "r": 0.132,
+        "irrMinusR": 0.192,
+        "r": 0.1319,
         "nm": null
       },
       "universePct": {
@@ -366,10 +364,10 @@
         "n": 533,
         "snapshot": "2026-11-28"
       },
-      "profile": "strong: valuation (98), balance (87), quality (81) \u00b7 weak: momentum (37)",
-      "business": 70.2,
-      "entry": 80.2,
-      "businessPct": 95.8,
+      "profile": "strong: valuation (98), balance (87), quality (81)",
+      "business": 70.6,
+      "entry": 81.2,
+      "businessPct": 96.0,
       "entryPct": 99.5,
       "cell": "strong/attractive",
       "peakGuard": true,
