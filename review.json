@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-02T21:57:17Z",
-  "asOf": "2026-12-02",
+  "publishedAt": "2026-12-03T21:57:44Z",
+  "asOf": "2026-12-03",
   "kind": "daily",
-  "reviewedAt": "2026-12-02T21:56:39.076Z",
+  "reviewedAt": "2026-12-03T21:56:50.425Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -16,7 +16,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "GEV",
@@ -28,11 +28,11 @@
       ],
       "cell": "strong/attractive",
       "lotTerm": "short",
-      "daysToLongTerm": 241,
+      "daysToLongTerm": 240,
       "flags": [
         "invalidation-flag"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "GOOGL",
@@ -45,11 +45,11 @@
       ],
       "cell": "weak/rich",
       "lotTerm": "short",
-      "daysToLongTerm": 81,
+      "daysToLongTerm": 80,
       "flags": [
         "deferred-long-term"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "APLD",
@@ -63,7 +63,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "MSFT",
@@ -77,7 +77,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "WULF",
@@ -92,7 +92,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "RIOT",
@@ -106,7 +106,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "IREN",
@@ -124,7 +124,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     },
     {
       "ticker": "AVGO",
@@ -134,11 +134,11 @@
       "triggers": [],
       "cell": "strong/rich",
       "lotTerm": "mixed",
-      "daysToLongTerm": 30,
+      "daysToLongTerm": 29,
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-02"
+      "asOf": "2026-12-03"
     }
   ],
   "newTriggers": []
