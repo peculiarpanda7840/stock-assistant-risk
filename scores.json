@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-03T22:26:50Z",
+  "publishedAt": "2026-12-04T06:57:10Z",
   "engine": "3.1.0",
   "tickers": {
     "GEV": {
@@ -254,6 +254,72 @@
         "gates": {
           "baseline": "fail",
           "earnings": "fail",
+          "unusual_volume": "unknown",
+          "volume": "unknown"
+        },
+        "track": null
+      }
+    },
+    "APLD": {
+      "asOf": "2026-12-01",
+      "score": 52,
+      "ratingRaw": "Hold",
+      "rating": "Hold",
+      "confidence": "low",
+      "coverage": 0.643,
+      "pillars": {
+        "quality": 50.7,
+        "growth": 33.2,
+        "valuation": 63.6,
+        "balance": 77.8,
+        "momentum": 3.6
+      },
+      "overlays": [
+        "insider: +5 points on Business (capped at +5)"
+      ],
+      "caps": [],
+      "peerSet": "parent tech (59)",
+      "benchmarks": {
+        "primary": "SPY",
+        "sector": "XLK"
+      },
+      "dcf": {
+        "impliedGrowth": null,
+        "consensusGrowth": null,
+        "irrMinusR": null,
+        "r": 0.1714,
+        "nm": "n/m: FCF \u2212 SBC \u2264 0 (-4727M): no cash flow to discount"
+      },
+      "universePct": {
+        "pct": 53,
+        "n": 533,
+        "snapshot": "2026-11-28"
+      },
+      "profile": "strong: balance (78), valuation (64) \u00b7 weak: momentum (4), growth (33)",
+      "business": 52.4,
+      "entry": 45.6,
+      "businessPct": 53.4,
+      "entryPct": 38.6,
+      "cell": "mid/fair",
+      "peakGuard": null,
+      "floorPass": true,
+      "optionsSignal": {
+        "asOf": "2026-12-03",
+        "state": "not_checked",
+        "direction": null,
+        "gap": 0,
+        "bias": null,
+        "move": 0.31,
+        "premCallShare": null,
+        "premCallShareMedian": null,
+        "ivSpreadZ": null,
+        "volumeZ": null,
+        "openSince": null,
+        "confirm": null,
+        "void": null,
+        "gates": {
+          "baseline": "fail",
+          "earnings": "pass",
           "unusual_volume": "unknown",
           "volume": "unknown"
         },
