@@ -1,0 +1,45 @@
+{
+  "publishedAt": "2026-12-05T02:20:15Z",
+  "asOf": "2026-12-04",
+  "follows": [],
+  "disclosures": [],
+  "members": [
+    {
+      "politicianId": "M001244",
+      "name": "Ashley Moody",
+      "status": "shortlisted",
+      "via": "watch",
+      "asOf": "2026-12-04",
+      "gap": 0.017589,
+      "total3y": 0.772549,
+      "total3ySpy": 0.231048
+    },
+    {
+      "politicianId": "T000278",
+      "name": "Tommy Tuberville",
+      "status": "failed",
+      "via": "watch",
+      "asOf": "2026-12-04",
+      "gap": 0.04166,
+      "total3y": 0.164256,
+      "total3ySpy": 0.653101
+    },
+    {
+      "politicianId": "K000389",
+      "name": "Ro Khanna",
+      "status": "failed",
+      "via": "watch",
+      "asOf": "2026-12-04",
+      "gap": -0.091254,
+      "total3y": -0.017273,
+      "total3ySpy": 0.059239
+    }
+  ],
+  "statusChanges": [],
+  "notes": [
+    "Amounts are disclosure ranges: every return and gap is an estimate (range midpoints).",
+    "Follows are a copy-trade signal: recommend-only, Justin sizes and places every trade. Exit is the 6-month horizon only.",
+    "Committee overlap is current committee membership against config/committee_sectors.yaml: context, never part of a Follow.",
+    "Engine cell is context only and never gates a Follow."
+  ]
+}
