@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-04T22:12:04Z",
+  "publishedAt": "2026-12-06T04:27:49Z",
   "tickers": [
     {
       "ticker": "GEV",
@@ -74,6 +74,21 @@
       "earningsNext": "2026-12-23",
       "thesisBreakers": "gross margin < 60% (81% FY26), NTM consensus revenue growth < 0% (+111% now), inventory days > 160 (133 now), 90-day EPS revisions < -10%",
       "priceInvalidationClose": 712.64,
+      "phaseNote": null
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy Corporation",
+      "alerts": {
+        "pctMove": 4.0,
+        "atrMove": 2.0,
+        "relVolume": 2.0,
+        "priceBelow": null,
+        "priceAbove": null
+      },
+      "earningsNext": null,
+      "thesisBreakers": null,
+      "priceInvalidationClose": null,
       "phaseNote": null
     }
   ]
