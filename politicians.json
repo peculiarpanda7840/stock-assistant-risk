@@ -1,7 +1,6248 @@
 {
-  "publishedAt": "2026-12-05T02:20:15Z",
-  "asOf": "2026-12-04",
-  "follows": [],
+  "publishedAt": "2026-12-07T21:54:15Z",
+  "asOf": "2026-12-07",
+  "follows": [
+    {
+      "id": "NFLX-oge:donald-j-trump-2026-11-09",
+      "ticker": "NFLX",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 58.98,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.27014,
+      "moveSinceFiling": -0.077717,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "NRG-oge:donald-j-trump-2026-11-09",
+      "ticker": "NRG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 98.69,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.094325,
+      "moveSinceFiling": 0.013244,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MCD-oge:donald-j-trump-2026-11-09",
+      "ticker": "MCD",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 284.07,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.095526,
+      "moveSinceFiling": 0.01639,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "APH-oge:donald-j-trump-2026-11-09",
+      "ticker": "APH",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 76.15,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Buy (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Buy",
+      "moveSinceTrade": -0.065227,
+      "moveSinceFiling": -0.056499,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TSLA-oge:donald-j-trump-2026-11-09",
+      "ticker": "TSLA",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 368.12,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.033784,
+      "moveSinceFiling": -0.026266,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PEP-oge:donald-j-trump-2026-11-09",
+      "ticker": "PEP",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 137.65,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.005882,
+      "moveSinceFiling": -0.019411,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CME-oge:donald-j-trump-2026-11-09",
+      "ticker": "CME",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 320.22,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.123139,
+      "moveSinceFiling": 0.051557,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ISRG-oge:donald-j-trump-2026-11-09",
+      "ticker": "ISRG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 419.33,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.135626,
+      "moveSinceFiling": -0.089521,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "COST-oge:donald-j-trump-2026-11-09",
+      "ticker": "COST",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 1096.73,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.201334,
+      "moveSinceFiling": 0.057551,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ORCL-oge:donald-j-trump-2026-11-09",
+      "ticker": "ORCL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 94.8,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.326701,
+      "moveSinceFiling": -0.208615,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ROL-oge:donald-j-trump-2026-11-09",
+      "ticker": "ROL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 37.64,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.045464,
+      "moveSinceFiling": -0.023352,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "BSX-oge:donald-j-trump-2026-11-09",
+      "ticker": "BSX",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 44.2,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.080699,
+      "moveSinceFiling": 0.004089,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "IBM-oge:donald-j-trump-2026-11-09",
+      "ticker": "IBM",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 268.08,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.166524,
+      "moveSinceFiling": 0.096801,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "JCI-oge:donald-j-trump-2026-11-09",
+      "ticker": "JCI",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 137.04,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.013116,
+      "moveSinceFiling": -0.031451,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CEG-oge:donald-j-trump-2026-11-09",
+      "ticker": "CEG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 243.23,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.130958,
+      "moveSinceFiling": -0.117675,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "LVS-oge:donald-j-trump-2026-11-09",
+      "ticker": "LVS",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 36.64,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.157396,
+      "moveSinceFiling": -0.088104,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MRVL-oge:donald-j-trump-2026-11-09",
+      "ticker": "MRVL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 146.71,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.302524,
+      "moveSinceFiling": -0.051035,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ORLY-oge:donald-j-trump-2026-11-09",
+      "ticker": "ORLY",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 92.32,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.049687,
+      "moveSinceFiling": 0.028177,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TTD-oge:donald-j-trump-2026-11-09",
+      "ticker": "TTD",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 14.19,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": 0.029753,
+      "moveSinceFiling": -0.049565,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PODD-oge:donald-j-trump-2026-11-09",
+      "ticker": "PODD",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 134.38,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.094352,
+      "moveSinceFiling": -0.102997,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ZTS-oge:donald-j-trump-2026-11-09",
+      "ticker": "ZTS",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 83.32,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.08588,
+      "moveSinceFiling": 0.012148,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "EQT-oge:donald-j-trump-2026-11-09",
+      "ticker": "EQT",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 50.23,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.09358,
+      "moveSinceFiling": 0.006412,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "GOOGL-oge:donald-j-trump-2026-11-09",
+      "ticker": "GOOGL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 287.75,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-07; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.140544,
+      "moveSinceFiling": -0.001388,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "NKE-oge:donald-j-trump-2026-11-09",
+      "ticker": "NKE",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 34.19,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.092841,
+      "moveSinceFiling": -0.132876,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PEG-oge:donald-j-trump-2026-11-09",
+      "ticker": "PEG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 76.3,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.047834,
+      "moveSinceFiling": 0.016927,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "HII-oge:donald-j-trump-2026-11-09",
+      "ticker": "HII",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 306.53,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.053214,
+      "moveSinceFiling": 0.011896,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "KR-oge:donald-j-trump-2026-11-09",
+      "ticker": "KR",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 70.32,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.220392,
+      "moveSinceFiling": 0.039693,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ATO-oge:donald-j-trump-2026-11-09",
+      "ticker": "ATO",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 172.23,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.033708,
+      "moveSinceFiling": 1.6e-05,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "VRT-oge:donald-j-trump-2026-11-09",
+      "ticker": "VRT",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 174.77,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Buy (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Buy",
+      "moveSinceTrade": -0.316691,
+      "moveSinceFiling": -0.127731,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "VZ-oge:donald-j-trump-2026-11-09",
+      "ticker": "VZ",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 48.72,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.016387,
+      "moveSinceFiling": 0.057751,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PYPL-oge:donald-j-trump-2026-11-09",
+      "ticker": "PYPL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 57.84,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.109219,
+      "moveSinceFiling": -0.034473,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "XYL-oge:donald-j-trump-2026-11-09",
+      "ticker": "XYL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 99.06,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.069116,
+      "moveSinceFiling": 0.00244,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ULTA-oge:donald-j-trump-2026-11-09",
+      "ticker": "ULTA",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 654.76,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.199941,
+      "moveSinceFiling": -0.015591,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "EXE-oge:donald-j-trump-2026-11-09",
+      "ticker": "EXE",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 83.54,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.158977,
+      "moveSinceFiling": -0.021806,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "COIN-oge:donald-j-trump-2026-11-09",
+      "ticker": "COIN",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 98.55,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.442654,
+      "moveSinceFiling": -0.2759,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "FIS-oge:donald-j-trump-2026-11-09",
+      "ticker": "FIS",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 25.78,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.361306,
+      "moveSinceFiling": -0.090332,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "SBAC-oge:donald-j-trump-2026-11-09",
+      "ticker": "SBAC",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-01",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 181.98,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 69 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.029792,
+      "moveSinceFiling": -0.037641,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "META-oge:donald-j-trump-2026-11-09",
+      "ticker": "META",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 650.6,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.098277,
+      "moveSinceFiling": 0.014391,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PG-oge:donald-j-trump-2026-11-09",
+      "ticker": "PG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 176.77,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.20523,
+      "moveSinceFiling": 0.050202,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "V-oge:donald-j-trump-2026-11-09",
+      "ticker": "V",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 433.56,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.147893,
+      "moveSinceFiling": 0.028905,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ABBV-oge:donald-j-trump-2026-11-09",
+      "ticker": "ABBV",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 289.37,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.112436,
+      "moveSinceFiling": -0.013399,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "JNJ-oge:donald-j-trump-2026-11-09",
+      "ticker": "JNJ",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 267.91,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.021671,
+      "moveSinceFiling": -0.045599,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PLTR-oge:donald-j-trump-2026-11-09",
+      "ticker": "PLTR",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 177.56,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.047799,
+      "moveSinceFiling": 0.049409,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "C-oge:donald-j-trump-2026-11-09",
+      "ticker": "C",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 115.24,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.137464,
+      "moveSinceFiling": -0.055178,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "GS-oge:donald-j-trump-2026-11-09",
+      "ticker": "GS",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 801.5,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.1973,
+      "moveSinceFiling": -0.110317,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "INTC-oge:donald-j-trump-2026-11-09",
+      "ticker": "INTC",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 55.64,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.382121,
+      "moveSinceFiling": -0.062826,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "XOM-oge:donald-j-trump-2026-11-09",
+      "ticker": "XOM",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 162.15,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.005949,
+      "moveSinceFiling": -0.009449,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "WFC-oge:donald-j-trump-2026-11-09",
+      "ticker": "WFC",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 79.85,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.100217,
+      "moveSinceFiling": -0.065973,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "WMT-oge:donald-j-trump-2026-11-09",
+      "ticker": "WMT",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 125.72,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.185032,
+      "moveSinceFiling": 0.000477,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "BRK.B-oge:donald-j-trump-2026-11-09",
+      "ticker": "BRK.B",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 576.28,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.140607,
+      "moveSinceFiling": 0.001791,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MSFT-oge:donald-j-trump-2026-11-09",
+      "ticker": "MSFT",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 458.57,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.075207,
+      "moveSinceFiling": -0.15724,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MA-oge:donald-j-trump-2026-11-09",
+      "ticker": "MA",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 674.55,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.148659,
+      "moveSinceFiling": 0.028575,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TRV-oge:donald-j-trump-2026-11-09",
+      "ticker": "TRV",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 408.73,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.120016,
+      "moveSinceFiling": 0.034236,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MU-oge:donald-j-trump-2026-11-09",
+      "ticker": "MU",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 678.12,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/attractive, 2026-12-07; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.290617,
+      "moveSinceFiling": -0.07506,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CDNS-oge:donald-j-trump-2026-11-09",
+      "ticker": "CDNS",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 290.14,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.053902,
+      "moveSinceFiling": -0.137848,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PANW-oge:donald-j-trump-2026-11-09",
+      "ticker": "PANW",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 455.14,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.385594,
+      "moveSinceFiling": 0.375502,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "SNOW-oge:donald-j-trump-2026-11-09",
+      "ticker": "SNOW",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 282.53,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.076216,
+      "moveSinceFiling": -0.029573,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "LLY-oge:donald-j-trump-2026-11-09",
+      "ticker": "LLY",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 1428.54,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.23291,
+      "moveSinceFiling": 0.012978,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "AMZN-oge:donald-j-trump-2026-11-09",
+      "ticker": "AMZN",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 255.26,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.001098,
+      "moveSinceFiling": -0.043719,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "UNP-oge:donald-j-trump-2026-11-09",
+      "ticker": "UNP",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 299.25,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.037738,
+      "moveSinceFiling": 0.012302,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "UNH-oge:donald-j-trump-2026-11-09",
+      "ticker": "UNH",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 358.6,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.097212,
+      "moveSinceFiling": -0.098134,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "AMAT-oge:donald-j-trump-2026-11-09",
+      "ticker": "AMAT",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 312.06,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.287209,
+      "moveSinceFiling": -0.156578,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CRM-oge:donald-j-trump-2026-11-09",
+      "ticker": "CRM",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 180.21,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.297369,
+      "moveSinceFiling": -0.16158,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "DASH-oge:donald-j-trump-2026-11-09",
+      "ticker": "DASH",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 180.59,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.201777,
+      "moveSinceFiling": -0.002045,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "HD-oge:donald-j-trump-2026-11-09",
+      "ticker": "HD",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 352.2,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.121254,
+      "moveSinceFiling": 0.003107,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "AMD-oge:donald-j-trump-2026-11-09",
+      "ticker": "AMD",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 428.69,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.062071,
+      "moveSinceFiling": -0.157084,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "GE-oge:donald-j-trump-2026-11-09",
+      "ticker": "GE",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 332.61,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.010973,
+      "moveSinceFiling": -0.008732,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "LRCX-oge:donald-j-trump-2026-11-09",
+      "ticker": "LRCX",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 190.42,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.337797,
+      "moveSinceFiling": -0.138205,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "ANET-oge:donald-j-trump-2026-11-09",
+      "ticker": "ANET",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 191.2,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.027405,
+      "moveSinceFiling": 0.027018,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MS-oge:donald-j-trump-2026-11-09",
+      "ticker": "MS",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 167.29,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.205416,
+      "moveSinceFiling": -0.105879,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "NVDA-oge:donald-j-trump-2026-11-09",
+      "ticker": "NVDA",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 130.87,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Buy (strong/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/attractive",
+      "engineRating": "Buy",
+      "moveSinceTrade": -0.415241,
+      "moveSinceFiling": -0.266362,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "AAPL-oge:donald-j-trump-2026-11-09",
+      "ticker": "AAPL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 349.46,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.076211,
+      "moveSinceFiling": -0.00275,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "PFE-oge:donald-j-trump-2026-11-09",
+      "ticker": "PFE",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 28.92,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.011105,
+      "moveSinceFiling": -0.010606,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "GLW-oge:donald-j-trump-2026-11-09",
+      "ticker": "GLW",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 107.1,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.255176,
+      "moveSinceFiling": -0.074157,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "SHW-oge:donald-j-trump-2026-11-09",
+      "ticker": "SHW",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 360.26,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/fair, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/fair",
+      "engineRating": "Sell",
+      "moveSinceTrade": 0.090059,
+      "moveSinceFiling": 0.008806,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "SLB-oge:donald-j-trump-2026-11-09",
+      "ticker": "SLB",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-02",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 47.35,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 68 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.180571,
+      "moveSinceFiling": -0.054517,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CRWV-oge:donald-j-trump-2026-11-09",
+      "ticker": "CRWV",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-09",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 45.23,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 61 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.523594,
+      "moveSinceFiling": -0.076562,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "INTU-oge:donald-j-trump-2026-11-09",
+      "ticker": "INTU",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-09",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 273.77,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 61 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.123887,
+      "moveSinceFiling": -0.19058,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TRGP-oge:donald-j-trump-2026-11-09",
+      "ticker": "TRGP",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 309.38,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.064105,
+      "moveSinceFiling": 0.130651,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TMO-oge:donald-j-trump-2026-11-09",
+      "ticker": "TMO",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 709.34,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.176902,
+      "moveSinceFiling": -0.017031,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "AJG-oge:donald-j-trump-2026-11-09",
+      "ticker": "AJG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 291.02,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (weak/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.196087,
+      "moveSinceFiling": 0.037135,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "DELL-oge:donald-j-trump-2026-11-09",
+      "ticker": "DELL",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 334.14,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.339539,
+      "moveSinceFiling": -0.035142,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "BKNG-oge:donald-j-trump-2026-11-09",
+      "ticker": "BKNG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 148.69,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.145018,
+      "moveSinceFiling": -0.090525,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TW-oge:donald-j-trump-2026-11-09",
+      "ticker": "TW",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 128.73,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": 0.257643,
+      "moveSinceFiling": 0.00484,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CRWD-oge:donald-j-trump-2026-11-09",
+      "ticker": "CRWD",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 245.47,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/fair, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/fair",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.175285,
+      "moveSinceFiling": 0.073891,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "MET-oge:donald-j-trump-2026-11-09",
+      "ticker": "MET",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 98.98,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.028776,
+      "moveSinceFiling": -0.026458,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "SUNB-oge:donald-j-trump-2026-11-09",
+      "ticker": "SUNB",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 80.64,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": 0.106428,
+      "moveSinceFiling": -0.012128,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "CFG-oge:donald-j-trump-2026-11-09",
+      "ticker": "CFG",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 58.35,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": -1,
+          "detail": "engine rates it Sell (weak/rich, 2026-12-04; context, never gates)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "weak/rich",
+      "engineRating": "Sell",
+      "moveSinceTrade": -0.15532,
+      "moveSinceFiling": -0.103687,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TFC-oge:donald-j-trump-2026-11-09",
+      "ticker": "TFC",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 45.73,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/attractive, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/attractive",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.081827,
+      "moveSinceFiling": -0.081827,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "D-oge:donald-j-trump-2026-11-09",
+      "ticker": "D",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-10",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 68.82,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 60 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.068174,
+      "moveSinceFiling": 0.01824,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "T-oge:donald-j-trump-2026-11-09",
+      "ticker": "T",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-11",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 22.98,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 59 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (strong/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "strong/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": -0.10822,
+      "moveSinceFiling": 0.054128,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "TJX-oge:donald-j-trump-2026-11-09",
+      "ticker": "TJX",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-15",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 137.27,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 55 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine Hold (mid/rich, 2026-12-04; context)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": "mid/rich",
+      "engineRating": "Hold",
+      "moveSinceTrade": 0.105575,
+      "moveSinceFiling": -0.002718,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "BLDR-oge:donald-j-trump-2026-11-09",
+      "ticker": "BLDR",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-21",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 56.88,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 49 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": -0.028025,
+      "moveSinceFiling": -0.13779,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "HRI-oge:donald-j-trump-2026-11-09",
+      "ticker": "HRI",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-21",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 145.78,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 49 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": 0.035811,
+      "moveSinceFiling": -0.128006,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "LEU-oge:donald-j-trump-2026-11-09",
+      "ticker": "LEU",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-21",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 74.59,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 49 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": -0.518308,
+      "moveSinceFiling": -0.364326,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    },
+    {
+      "id": "AXTI-oge:donald-j-trump-2026-11-09",
+      "ticker": "AXTI",
+      "status": "open",
+      "opener": "oge:donald-j-trump",
+      "politicians": [
+        {
+          "politicianId": "oge:donald-j-trump",
+          "name": "Donald J Trump",
+          "seenAt": "2026-12-07T00:00:00Z"
+        }
+      ],
+      "tradeDate": "2026-09-21",
+      "filedDate": "2026-11-09",
+      "openedAsOf": "2026-12-07",
+      "entryClose": 33.72,
+      "horizonEnd": "2027-06-01",
+      "closedAsOf": null,
+      "closedReason": null,
+      "confidence": "low",
+      "factors": [
+        {
+          "factor": "base",
+          "effect": 0,
+          "detail": "starts at med"
+        },
+        {
+          "factor": "cluster",
+          "effect": 0,
+          "detail": "no other vetted politician bought it within 30 days"
+        },
+        {
+          "factor": "tiny-gap",
+          "effect": 0,
+          "detail": "opener's 1Y reliability gap +13.2 pts (needs at most +2.0 pts)"
+        },
+        {
+          "factor": "late-filed",
+          "effect": -1,
+          "detail": "filed 49 days after the trade (more than 30)"
+        },
+        {
+          "factor": "ocr-or-inferred",
+          "effect": -1,
+          "detail": "OCR'd paper filing, ticker inferred by the source"
+        },
+        {
+          "factor": "engine-sell",
+          "effect": 0,
+          "detail": "engine score unavailable (not in the forward log)"
+        }
+      ],
+      "committeeFlags": [],
+      "engineCell": null,
+      "engineRating": null,
+      "moveSinceTrade": -0.578131,
+      "moveSinceFiling": -0.214169,
+      "markDate": "2026-12-07",
+      "stockReturn": 0.0,
+      "spyReturn": 0.0,
+      "excess": 0.0,
+      "politicianSoldSince": [],
+      "seenAt": "2026-12-07T00:00:00Z",
+      "closedSeenAt": null
+    }
+  ],
   "disclosures": [],
   "members": [
     {
@@ -9,30 +6250,40 @@
       "name": "Ashley Moody",
       "status": "shortlisted",
       "via": "watch",
-      "asOf": "2026-12-04",
-      "gap": 0.017589,
-      "total3y": 0.772549,
-      "total3ySpy": 0.231048
+      "asOf": "2026-12-07",
+      "gap": 0.018019,
+      "total3y": 0.70563,
+      "total3ySpy": 0.219314
+    },
+    {
+      "politicianId": "oge:donald-j-trump",
+      "name": "Donald J Trump",
+      "status": "shortlisted",
+      "via": "watch",
+      "asOf": "2026-12-07",
+      "gap": 0.132226,
+      "total3y": 0.385345,
+      "total3ySpy": 0.297388
     },
     {
       "politicianId": "T000278",
       "name": "Tommy Tuberville",
       "status": "failed",
       "via": "watch",
-      "asOf": "2026-12-04",
-      "gap": 0.04166,
-      "total3y": 0.164256,
-      "total3ySpy": 0.653101
+      "asOf": "2026-12-07",
+      "gap": 0.038651,
+      "total3y": 0.16442,
+      "total3ySpy": 0.631842
     },
     {
       "politicianId": "K000389",
       "name": "Ro Khanna",
       "status": "failed",
       "via": "watch",
-      "asOf": "2026-12-04",
-      "gap": -0.091254,
-      "total3y": -0.017273,
-      "total3ySpy": 0.059239
+      "asOf": "2026-12-07",
+      "gap": -0.089538,
+      "total3y": -0.028811,
+      "total3ySpy": 0.049143
     }
   ],
   "statusChanges": [],
