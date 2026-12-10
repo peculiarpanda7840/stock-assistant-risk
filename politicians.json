@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-10T21:50:40Z",
+  "publishedAt": "2026-12-10T21:58:40Z",
   "asOf": "2026-12-10",
   "follows": [
     {
@@ -6250,40 +6250,40 @@
       "name": "Ashley Moody",
       "status": "shortlisted",
       "via": "watch",
-      "asOf": "2026-12-09",
-      "gap": 0.017826,
-      "total3y": 0.761486,
-      "total3ySpy": 0.225418
+      "asOf": "2026-12-10",
+      "gap": 0.016945,
+      "total3y": 0.652997,
+      "total3ySpy": 0.189488
     },
     {
       "politicianId": "oge:donald-j-trump",
       "name": "Donald J Trump",
       "status": "shortlisted",
       "via": "watch",
-      "asOf": "2026-12-09",
-      "gap": 0.130938,
-      "total3y": 0.392685,
-      "total3ySpy": 0.303882
+      "asOf": "2026-12-10",
+      "gap": 0.095691,
+      "total3y": 0.358538,
+      "total3ySpy": 0.265652
     },
     {
       "politicianId": "T000278",
       "name": "Tommy Tuberville",
       "status": "failed",
       "via": "watch",
-      "asOf": "2026-12-09",
-      "gap": 0.040692,
-      "total3y": 0.168404,
-      "total3ySpy": 0.63299
+      "asOf": "2026-12-10",
+      "gap": 0.036825,
+      "total3y": 0.111098,
+      "total3ySpy": 0.58511
     },
     {
       "politicianId": "K000389",
       "name": "Ro Khanna",
       "status": "failed",
       "via": "watch",
-      "asOf": "2026-12-09",
-      "gap": -0.090608,
-      "total3y": -0.022657,
-      "total3ySpy": 0.054395
+      "asOf": "2026-12-10",
+      "gap": -0.087437,
+      "total3y": -0.051522,
+      "total3ySpy": 0.023479
     }
   ],
   "statusChanges": [],
