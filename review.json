@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-14T11:02:20Z",
+  "publishedAt": "2026-12-14T21:56:38Z",
   "asOf": "2026-12-14",
-  "kind": "weekly",
-  "reviewedAt": "2026-12-14T11:01:07.484Z",
+  "kind": "daily",
+  "reviewedAt": "2026-12-14T21:56:07.885Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -20,19 +20,18 @@
     },
     {
       "ticker": "GOOGL",
-      "action": "Trim",
+      "action": "Swap",
       "trimPct": 25,
-      "swapTo": null,
+      "swapTo": "GEV",
       "triggers": [
         "invalidation",
+        "swap",
         "engine-sell"
       ],
       "cell": "weak/rich",
-      "lotTerm": "short",
-      "daysToLongTerm": 69,
-      "flags": [
-        "deferred-long-term"
-      ],
+      "lotTerm": "unknown",
+      "daysToLongTerm": null,
+      "flags": [],
       "asOf": "2026-12-14"
     },
     {
@@ -84,7 +83,7 @@
       "ticker": "WULF",
       "action": "Swap",
       "trimPct": 25,
-      "swapTo": "GEV",
+      "swapTo": "NVDA",
       "triggers": [
         "swap",
         "dilution"
@@ -92,14 +91,16 @@
       "cell": "weak/rich",
       "lotTerm": "unknown",
       "daysToLongTerm": null,
-      "flags": [],
+      "flags": [
+        "swap-taken"
+      ],
       "asOf": "2026-12-14"
     },
     {
       "ticker": "RIOT",
       "action": "Swap",
       "trimPct": 25,
-      "swapTo": "NVDA",
+      "swapTo": "DELL",
       "triggers": [
         "swap"
       ],
@@ -143,5 +144,11 @@
       "asOf": "2026-12-14"
     }
   ],
-  "newTriggers": []
+  "newTriggers": [
+    {
+      "ticker": "GOOGL",
+      "trigger": "swap",
+      "action": "Swap"
+    }
+  ]
 }
