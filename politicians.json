@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-14T21:59:24Z",
+  "publishedAt": "2026-12-15T10:23:08Z",
   "asOf": "2026-12-14",
   "follows": [
     {
@@ -2335,9 +2335,9 @@
       "moveSinceTrade": -0.361306,
       "moveSinceFiling": -0.090332,
       "markDate": "2026-12-14",
-      "stockReturn": -0.107836,
+      "stockReturn": -0.090366,
       "spyReturn": -0.032879,
-      "excess": -0.074957,
+      "excess": -0.057487,
       "politicianSoldSince": [],
       "seenAt": "2026-12-07T00:00:00Z",
       "closedSeenAt": null
@@ -2465,9 +2465,9 @@
       "moveSinceTrade": 0.098277,
       "moveSinceFiling": 0.014391,
       "markDate": "2026-12-14",
-      "stockReturn": 0.013126,
+      "stockReturn": 0.013901,
       "spyReturn": -0.032879,
-      "excess": 0.046005,
+      "excess": 0.046779,
       "politicianSoldSince": [],
       "seenAt": "2026-12-07T00:00:00Z",
       "closedSeenAt": null
@@ -6105,9 +6105,9 @@
       "moveSinceTrade": 0.035811,
       "moveSinceFiling": -0.128006,
       "markDate": "2026-12-14",
-      "stockReturn": -0.04397,
+      "stockReturn": -0.03934,
       "spyReturn": -0.032879,
-      "excess": -0.011092,
+      "excess": -0.006462,
       "politicianSoldSince": [],
       "seenAt": "2026-12-07T00:00:00Z",
       "closedSeenAt": null
