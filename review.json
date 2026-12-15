@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-14T21:56:38Z",
-  "asOf": "2026-12-14",
+  "publishedAt": "2026-12-15T21:51:59Z",
+  "asOf": "2026-12-15",
   "kind": "daily",
-  "reviewedAt": "2026-12-14T21:56:07.885Z",
+  "reviewedAt": "2026-12-15T21:51:08.646Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -16,23 +16,25 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "GOOGL",
-      "action": "Swap",
+      "action": "Trim",
       "trimPct": 25,
-      "swapTo": "GEV",
+      "swapTo": null,
       "triggers": [
         "invalidation",
-        "swap",
         "engine-sell"
       ],
       "cell": "weak/rich",
-      "lotTerm": "unknown",
-      "daysToLongTerm": null,
-      "flags": [],
-      "asOf": "2026-12-14"
+      "lotTerm": "short",
+      "daysToLongTerm": 68,
+      "flags": [
+        "deferred-long-term",
+        "wash-sale"
+      ],
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "GEV",
@@ -44,12 +46,12 @@
       ],
       "cell": "strong/attractive",
       "lotTerm": "short",
-      "daysToLongTerm": 229,
+      "daysToLongTerm": 228,
       "flags": [
         "below-minimum",
         "invalidation-flag"
       ],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "MSFT",
@@ -63,7 +65,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "APLD",
@@ -77,13 +79,13 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "WULF",
       "action": "Swap",
       "trimPct": 25,
-      "swapTo": "NVDA",
+      "swapTo": "GEV",
       "triggers": [
         "swap",
         "dilution"
@@ -91,16 +93,14 @@
       "cell": "weak/rich",
       "lotTerm": "unknown",
       "daysToLongTerm": null,
-      "flags": [
-        "swap-taken"
-      ],
-      "asOf": "2026-12-14"
+      "flags": [],
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "RIOT",
       "action": "Swap",
       "trimPct": 25,
-      "swapTo": "DELL",
+      "swapTo": "NVDA",
       "triggers": [
         "swap"
       ],
@@ -110,7 +110,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "AVGO",
@@ -120,11 +120,11 @@
       "triggers": [],
       "cell": "strong/rich",
       "lotTerm": "mixed",
-      "daysToLongTerm": 18,
+      "daysToLongTerm": 17,
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     },
     {
       "ticker": "IREN",
@@ -133,22 +133,23 @@
       "swapTo": null,
       "triggers": [
         "swap",
+        "engine-sell",
         "dilution"
       ],
-      "cell": "mid/rich",
+      "cell": "weak/rich",
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [
         "below-minimum"
       ],
-      "asOf": "2026-12-14"
+      "asOf": "2026-12-15"
     }
   ],
   "newTriggers": [
     {
-      "ticker": "GOOGL",
-      "trigger": "swap",
-      "action": "Swap"
+      "ticker": "IREN",
+      "trigger": "engine-sell",
+      "action": "Keep"
     }
   ]
 }
