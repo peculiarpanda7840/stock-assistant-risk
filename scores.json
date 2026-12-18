@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-18T22:11:01Z",
+  "publishedAt": "2026-12-18T23:12:01Z",
   "engine": "3.1.0",
   "tickers": {
     "GEV": {
@@ -174,12 +174,12 @@
       "peakGuard": null,
       "floorPass": false,
       "optionsSignal": {
-        "asOf": "2026-12-17",
+        "asOf": "2026-12-18",
         "state": "not_checked",
         "direction": null,
         "gap": 0,
         "bias": null,
-        "move": 0.09,
+        "move": 0.55,
         "premCallShare": null,
         "premCallShareMedian": null,
         "ivSpreadZ": null,
