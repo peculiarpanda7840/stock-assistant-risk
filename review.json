@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-17T22:14:07Z",
-  "asOf": "2026-12-17",
+  "publishedAt": "2026-12-18T22:11:39Z",
+  "asOf": "2026-12-18",
   "kind": "daily",
-  "reviewedAt": "2026-12-17T22:12:51.177Z",
+  "reviewedAt": "2026-12-18T22:01:29.010Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -16,7 +16,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "GEV",
@@ -28,12 +28,11 @@
       ],
       "cell": "strong/attractive",
       "lotTerm": "short",
-      "daysToLongTerm": 226,
+      "daysToLongTerm": 225,
       "flags": [
-        "below-minimum",
         "invalidation-flag"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "GOOGL",
@@ -46,12 +45,12 @@
       ],
       "cell": "weak/rich",
       "lotTerm": "short",
-      "daysToLongTerm": 66,
+      "daysToLongTerm": 65,
       "flags": [
         "deferred-long-term",
         "wash-sale"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "MSFT",
@@ -65,7 +64,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "APLD",
@@ -79,7 +78,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "WULF",
@@ -94,7 +93,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "RIOT",
@@ -110,7 +109,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "AVGO",
@@ -120,11 +119,11 @@
       "triggers": [],
       "cell": "strong/rich",
       "lotTerm": "mixed",
-      "daysToLongTerm": 15,
+      "daysToLongTerm": 14,
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     },
     {
       "ticker": "IREN",
@@ -142,7 +141,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-17"
+      "asOf": "2026-12-18"
     }
   ],
   "newTriggers": []
