@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-18T22:11:39Z",
-  "asOf": "2026-12-18",
-  "kind": "daily",
-  "reviewedAt": "2026-12-18T22:01:29.010Z",
+  "publishedAt": "2026-12-21T12:20:03Z",
+  "asOf": "2026-12-21",
+  "kind": "weekly",
+  "reviewedAt": "2026-12-21T11:01:26.087Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -10,13 +10,13 @@
       "trimPct": null,
       "swapTo": null,
       "triggers": [],
-      "cell": "weak/rich",
+      "cell": "weak/fair",
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "GEV",
@@ -28,11 +28,11 @@
       ],
       "cell": "strong/attractive",
       "lotTerm": "short",
-      "daysToLongTerm": 225,
+      "daysToLongTerm": 222,
       "flags": [
         "invalidation-flag"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "GOOGL",
@@ -45,12 +45,12 @@
       ],
       "cell": "weak/rich",
       "lotTerm": "short",
-      "daysToLongTerm": 65,
+      "daysToLongTerm": 62,
       "flags": [
         "deferred-long-term",
         "wash-sale"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "MSFT",
@@ -64,7 +64,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "APLD",
@@ -78,7 +78,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "WULF",
@@ -93,7 +93,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "RIOT",
@@ -109,7 +109,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "AVGO",
@@ -119,11 +119,11 @@
       "triggers": [],
       "cell": "strong/rich",
       "lotTerm": "mixed",
-      "daysToLongTerm": 14,
+      "daysToLongTerm": 11,
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     },
     {
       "ticker": "IREN",
@@ -141,7 +141,7 @@
       "flags": [
         "swap-taken"
       ],
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-21"
     }
   ],
   "newTriggers": []
