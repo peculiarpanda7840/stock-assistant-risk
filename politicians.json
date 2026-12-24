@@ -1,5 +1,5 @@
 {
-  "publishedAt": "2026-12-23T21:55:31Z",
+  "publishedAt": "2026-12-24T10:07:43Z",
   "asOf": "2026-12-23",
   "follows": [
     {
@@ -255,9 +255,9 @@
       "moveSinceTrade": -0.065227,
       "moveSinceFiling": -0.056499,
       "markDate": "2026-12-23",
-      "stockReturn": 0.028365,
+      "stockReturn": 0.030316,
       "spyReturn": 0.021763,
-      "excess": 0.006602,
+      "excess": 0.008553,
       "politicianSoldSince": [],
       "seenAt": "2026-12-07T00:00:00Z",
       "closedSeenAt": null
