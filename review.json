@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-28T11:03:39Z",
+  "publishedAt": "2026-12-28T21:53:02Z",
   "asOf": "2026-12-28",
-  "kind": "weekly",
-  "reviewedAt": "2026-12-28T11:02:34.227Z",
+  "kind": "daily",
+  "reviewedAt": "2026-12-28T21:52:34.661Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -15,6 +15,22 @@
       "daysToLongTerm": null,
       "flags": [
         "lock-gains-advisory"
+      ],
+      "asOf": "2026-12-28"
+    },
+    {
+      "ticker": "GEV",
+      "action": "Keep",
+      "trimPct": null,
+      "swapTo": null,
+      "triggers": [
+        "engine-buy"
+      ],
+      "cell": "strong/attractive",
+      "lotTerm": "short",
+      "daysToLongTerm": 215,
+      "flags": [
+        "invalidation-flag"
       ],
       "asOf": "2026-12-28"
     },
@@ -33,22 +49,6 @@
       "flags": [
         "deferred-long-term",
         "wash-sale"
-      ],
-      "asOf": "2026-12-28"
-    },
-    {
-      "ticker": "GEV",
-      "action": "Keep",
-      "trimPct": null,
-      "swapTo": null,
-      "triggers": [
-        "engine-buy"
-      ],
-      "cell": "strong/attractive",
-      "lotTerm": "short",
-      "daysToLongTerm": 215,
-      "flags": [
-        "invalidation-flag"
       ],
       "asOf": "2026-12-28"
     },
