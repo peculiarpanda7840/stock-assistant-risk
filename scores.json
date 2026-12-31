@@ -1,20 +1,20 @@
 {
-  "publishedAt": "2026-12-30T22:42:27Z",
+  "publishedAt": "2026-12-31T21:47:08Z",
   "engine": "3.1.0",
   "tickers": {
     "GEV": {
-      "asOf": "2026-12-30",
-      "score": 74,
+      "asOf": "2026-12-31",
+      "score": 73,
       "ratingRaw": "Buy",
       "rating": "Buy",
       "confidence": "low",
       "coverage": 0.917,
       "pillars": {
         "quality": 73.2,
-        "growth": 69.1,
-        "valuation": 72.8,
-        "balance": 73.0,
-        "momentum": 24.8
+        "growth": 67.6,
+        "valuation": 71.9,
+        "balance": 72.8,
+        "momentum": 26.9
       },
       "overlays": [
         "insider: +3 points on Business"
@@ -26,21 +26,21 @@
         "sector": "XLU"
       },
       "dcf": {
-        "impliedGrowth": 0.0367,
-        "consensusGrowth": 0.2214,
-        "irrMinusR": 0.1079,
-        "r": 0.117,
+        "impliedGrowth": 0.0339,
+        "consensusGrowth": 0.2219,
+        "irrMinusR": 0.1104,
+        "r": 0.1169,
         "nm": null
       },
       "universePct": {
-        "pct": 99,
+        "pct": 98,
         "n": 533,
         "snapshot": "2026-12-26"
       },
-      "profile": "strong: quality (73), valuation (73), balance (73), growth (69) \u00b7 weak: momentum (25)",
-      "business": 74.1,
+      "profile": "strong: quality (73), balance (73), valuation (72), growth (68) \u00b7 weak: momentum (27)",
+      "business": 73.3,
       "entry": 58.4,
-      "businessPct": 99.0,
+      "businessPct": 98.4,
       "entryPct": 75.5,
       "cell": "strong/attractive",
       "peakGuard": null,
@@ -69,7 +69,7 @@
       }
     },
     "GOOGL": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "score": 43,
       "ratingRaw": "Sell",
       "rating": "Sell",
@@ -77,10 +77,10 @@
       "coverage": 0.921,
       "pillars": {
         "quality": 34.7,
-        "growth": 37.2,
-        "valuation": 38.0,
+        "growth": 37.7,
+        "valuation": 38.9,
         "balance": 68.6,
-        "momentum": 20.0
+        "momentum": 20.3
       },
       "overlays": [],
       "caps": [],
@@ -93,19 +93,19 @@
         "impliedGrowth": null,
         "consensusGrowth": null,
         "irrMinusR": null,
-        "r": 0.1078,
+        "r": 0.1077,
         "nm": "n/m: FCF \u2212 SBC \u2264 0 (-10662M): no cash flow to discount"
       },
       "universePct": {
-        "pct": 17,
+        "pct": 18,
         "n": 533,
         "snapshot": "2026-12-26"
       },
-      "profile": "strong: balance (69) \u00b7 weak: momentum (20), quality (35), growth (37), valuation (38)",
-      "business": 42.7,
-      "entry": 32.6,
-      "businessPct": 17.2,
-      "entryPct": 8.5,
+      "profile": "strong: balance (69) \u00b7 weak: momentum (20), quality (35), growth (38), valuation (39)",
+      "business": 43.0,
+      "entry": 33.3,
+      "businessPct": 17.7,
+      "entryPct": 9.1,
       "cell": "weak/rich",
       "peakGuard": null,
       "floorPass": false,
@@ -133,18 +133,18 @@
       }
     },
     "VST": {
-      "asOf": "2026-12-30",
-      "score": 50,
+      "asOf": "2026-12-31",
+      "score": 51,
       "ratingRaw": "Hold",
       "rating": "Hold",
       "confidence": "low",
       "coverage": 0.975,
       "pillars": {
         "quality": 61.3,
-        "growth": 41.4,
-        "valuation": 72.7,
+        "growth": 42.8,
+        "valuation": 72.3,
         "balance": 54.8,
-        "momentum": 32.1
+        "momentum": 31.9
       },
       "overlays": [],
       "caps": [],
@@ -154,22 +154,22 @@
         "sector": "XLU"
       },
       "dcf": {
-        "impliedGrowth": 0.1663,
-        "consensusGrowth": 0.1476,
-        "irrMinusR": -0.0069,
-        "r": 0.1062,
+        "impliedGrowth": 0.1624,
+        "consensusGrowth": 0.1479,
+        "irrMinusR": -0.0054,
+        "r": 0.1061,
         "nm": null
       },
       "universePct": {
-        "pct": 44,
+        "pct": 48,
         "n": 533,
         "snapshot": "2026-12-26"
       },
-      "profile": "strong: valuation (73), quality (61) \u00b7 weak: momentum (32)",
-      "business": 50.1,
-      "entry": 60.6,
-      "businessPct": 44.0,
-      "entryPct": 81.7,
+      "profile": "strong: valuation (72), quality (61) \u00b7 weak: momentum (32)",
+      "business": 50.8,
+      "entry": 60.2,
+      "businessPct": 47.9,
+      "entryPct": 80.6,
       "cell": "mid/attractive",
       "peakGuard": null,
       "floorPass": false,
@@ -197,7 +197,7 @@
       }
     },
     "AVGO": {
-      "asOf": "2026-12-30",
+      "asOf": "2026-12-31",
       "score": 68,
       "ratingRaw": "Hold",
       "rating": "Hold",
@@ -206,9 +206,9 @@
       "pillars": {
         "quality": 61.2,
         "growth": 72.1,
-        "valuation": 31.4,
+        "valuation": 38.1,
         "balance": 67.1,
-        "momentum": 64.0
+        "momentum": 64.9
       },
       "overlays": [
         "beneish: confidence \u22121"
@@ -220,10 +220,10 @@
         "sector": "SMH"
       },
       "dcf": {
-        "impliedGrowth": 0.3519,
+        "impliedGrowth": 0.348,
         "consensusGrowth": 0.4,
-        "irrMinusR": 0.0188,
-        "r": 0.1269,
+        "irrMinusR": 0.0205,
+        "r": 0.1268,
         "nm": null
       },
       "universePct": {
@@ -231,12 +231,12 @@
         "n": 533,
         "snapshot": "2026-12-26"
       },
-      "profile": "strong: growth (72), balance (67), momentum (64), quality (61) \u00b7 weak: valuation (31)",
+      "profile": "strong: growth (72), balance (67), momentum (65), quality (61) \u00b7 weak: valuation (38)",
       "business": 67.8,
-      "entry": 41.2,
+      "entry": 46.1,
       "businessPct": 93.5,
-      "entryPct": 22.4,
-      "cell": "strong/rich",
+      "entryPct": 40.4,
+      "cell": "strong/fair",
       "peakGuard": false,
       "floorPass": true,
       "optionsSignal": {
@@ -263,18 +263,18 @@
       }
     },
     "MU": {
-      "asOf": "2026-12-30",
-      "score": 72,
+      "asOf": "2026-12-31",
+      "score": 73,
       "ratingRaw": "Buy",
       "rating": "Hold",
       "confidence": "low",
       "coverage": 1.0,
       "pillars": {
         "quality": 81.9,
-        "growth": 59.9,
+        "growth": 60.5,
         "valuation": 98.5,
         "balance": 88.5,
-        "momentum": 40.4
+        "momentum": 39.9
       },
       "overlays": [
         "beneish: confidence \u22121",
@@ -289,10 +289,10 @@
         "sector": "SMH"
       },
       "dcf": {
-        "impliedGrowth": -0.0084,
+        "impliedGrowth": -0.0142,
         "consensusGrowth": 0.4,
-        "irrMinusR": 0.2681,
-        "r": 0.1319,
+        "irrMinusR": 0.2682,
+        "r": 0.1318,
         "nm": null
       },
       "universePct": {
@@ -300,9 +300,9 @@
         "n": 533,
         "snapshot": "2026-12-26"
       },
-      "profile": "strong: valuation (98), balance (89), quality (82), growth (60) \u00b7 weak: momentum (40)",
-      "business": 72.2,
-      "entry": 81.1,
+      "profile": "strong: valuation (98), balance (89), quality (82), growth (61) \u00b7 weak: momentum (40)",
+      "business": 72.5,
+      "entry": 80.9,
       "businessPct": 97.8,
       "entryPct": 99.2,
       "cell": "strong/attractive",
@@ -332,18 +332,18 @@
       }
     },
     "BE": {
-      "asOf": "2026-12-30",
-      "score": 71,
+      "asOf": "2026-12-31",
+      "score": 70,
       "ratingRaw": "Hold",
       "rating": "Hold",
       "confidence": "low",
       "coverage": 0.733,
       "pillars": {
         "quality": 62.6,
-        "growth": 79.0,
+        "growth": 76.9,
         "valuation": 35.9,
         "balance": 61.5,
-        "momentum": 35.9
+        "momentum": 37.3
       },
       "overlays": [],
       "caps": [],
@@ -364,11 +364,11 @@
         "n": 533,
         "snapshot": "2026-12-26"
       },
-      "profile": "strong: growth (79), quality (63), balance (61) \u00b7 weak: valuation (36), momentum (36)",
-      "business": 70.6,
-      "entry": 35.9,
-      "businessPct": 96.3,
-      "entryPct": 11.4,
+      "profile": "strong: growth (77), quality (63), balance (61) \u00b7 weak: valuation (36), momentum (37)",
+      "business": 69.5,
+      "entry": 36.3,
+      "businessPct": 95.6,
+      "entryPct": 12.3,
       "cell": "strong/rich",
       "peakGuard": null,
       "floorPass": false,
