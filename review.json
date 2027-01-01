@@ -1,8 +1,8 @@
 {
-  "publishedAt": "2026-12-31T21:52:26Z",
-  "asOf": "2026-12-31",
+  "publishedAt": "2027-01-01T21:52:43Z",
+  "asOf": "2027-01-01",
   "kind": "daily",
-  "reviewedAt": "2026-12-31T21:51:49.053Z",
+  "reviewedAt": "2027-01-01T21:51:49.735Z",
   "holdings": [
     {
       "ticker": "MAIN",
@@ -16,7 +16,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "GEV",
@@ -28,11 +28,11 @@
       ],
       "cell": "strong/attractive",
       "lotTerm": "short",
-      "daysToLongTerm": 212,
+      "daysToLongTerm": 211,
       "flags": [
         "invalidation-flag"
       ],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "GOOGL",
@@ -45,12 +45,12 @@
       ],
       "cell": "weak/rich",
       "lotTerm": "short",
-      "daysToLongTerm": 52,
+      "daysToLongTerm": 51,
       "flags": [
         "deferred-long-term",
         "wash-sale"
       ],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "MSFT",
@@ -64,7 +64,7 @@
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "APLD",
@@ -78,7 +78,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "WULF",
@@ -93,7 +93,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "RIOT",
@@ -105,7 +105,7 @@
       "lotTerm": "unknown",
       "daysToLongTerm": null,
       "flags": [],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "AVGO",
@@ -115,11 +115,11 @@
       "triggers": [],
       "cell": "strong/fair",
       "lotTerm": "mixed",
-      "daysToLongTerm": 1,
+      "daysToLongTerm": 90,
       "flags": [
         "lock-gains-advisory"
       ],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     },
     {
       "ticker": "IREN",
@@ -137,7 +137,7 @@
       "flags": [
         "below-minimum"
       ],
-      "asOf": "2026-12-31"
+      "asOf": "2027-01-01"
     }
   ],
   "newTriggers": []
